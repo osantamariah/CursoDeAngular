@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "nombre": "Portátil ligero",
+    "descripcion": "Portátil para trabajo y estudio con pantalla de 14 pulgadas.",
+    "precio": 799,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 2,
+    "nombre": "Teclado mecánico",
+    "descripcion": "Teclado mecánico compacto con conexión USB.",
+    "precio": 89.99,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 3,
+    "nombre": "Ratón inalámbrico",
+    "descripcion": "Ratón ergonómico inalámbrico con sensor óptico.",
+    "precio": 29.5,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 4,
+    "nombre": "Monitor 27 pulgadas",
+    "descripcion": "Monitor IPS con resolución QHD para escritorio.",
+    "precio": 249,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 5,
+    "nombre": "Auriculares Bluetooth",
+    "descripcion": "Auriculares inalámbricos con micrófono integrado.",
+    "precio": 64.9,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 6,
+    "nombre": "Webcam Full HD",
+    "descripcion": "Cámara web Full HD con soporte ajustable.",
+    "precio": 47.99,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 7,
+    "nombre": "Micrófono USB",
+    "descripcion": "Micrófono USB para videollamadas y grabación.",
+    "precio": 72,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 8,
+    "nombre": "Hub USB-C",
+    "descripcion": "Adaptador multipuerto USB-C con HDMI y USB 3.0.",
+    "precio": 39.95,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 9,
+    "nombre": "Silla ergonómica",
+    "descripcion": "Silla de oficina con altura y respaldo ajustables.",
+    "precio": 189,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 10,
+    "nombre": "Lámpara de escritorio",
+    "descripcion": "Lámpara LED regulable con brazo flexible.",
+    "precio": 34.5,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 11,
+    "nombre": "Soporte para portátil",
+    "descripcion": "Soporte metálico plegable para portátil.",
+    "precio": 25,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 12,
+    "nombre": "Disco SSD externo",
+    "descripcion": "Unidad SSD externa de 1 TB con conexión USB-C.",
+    "precio": 109,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 13,
+    "nombre": "Tableta gráfica",
+    "descripcion": "Tableta gráfica con lápiz sensible a la presión.",
+    "precio": 139.99,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 14,
+    "nombre": "Altavoces compactos",
+    "descripcion": "Altavoces estéreo compactos para escritorio.",
+    "precio": 54,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 15,
+    "nombre": "Router Wi-Fi",
+    "descripcion": "Router de doble banda para el hogar.",
+    "precio": 84.9,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 16,
+    "nombre": "Mochila para portátil",
+    "descripcion": "Mochila acolchada con compartimento para portátil.",
+    "precio": 59,
+    "imagen": "/uploads/product-placeholder.svg"
+  },
+  {
+    "id": 17,
+    "nombre": "Base refrigerante",
+    "descripcion": "Base refrigerante USB con ventiladores silenciosos.",
+    "precio": 31.75,
+    "imagen": "/uploads/product-placeholder.svg"
+  }
+]

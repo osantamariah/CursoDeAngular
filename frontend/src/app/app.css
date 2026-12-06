@@ -1,0 +1,62 @@
+.site-shell {
+  margin: 2rem auto;
+  max-width: 1140px;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 0.25rem;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+}
+
+.site-header {
+  padding: 1.25rem 1.5rem;
+  color: #fff;
+  background: #e03137;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.site-nav {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #c92a31;
+}
+
+.site-nav a {
+  padding: 0.5rem 0.75rem;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 0.25rem;
+}
+
+.site-nav a:hover,
+.site-nav a.active {
+  color: #212529;
+  background: #fff;
+}
+
+.site-main {
+  min-height: 24rem;
+  padding: 1.5rem;
+}
+
+.site-footer {
+  padding: 1rem 1.5rem;
+  color: #6c757d;
+  border-top: 1px solid #dee2e6;
+}
+
+@media (max-width: 575.98px) {
+  .site-shell {
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .site-main {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,19 @@
+<div class="site-shell">
+  <header class="site-header">
+    <h1>{{ title }}</h1>
+  </header>
+
+  <nav class="site-nav" aria-label="Navegación principal">
+    <a routerLink="/home" routerLinkActive="active">Inicio</a>
+    <a routerLink="/productos" routerLinkActive="active">Productos</a>
+    <a routerLink="/crear-producto" routerLinkActive="active">Crear producto</a>
+  </nav>
+
+  <main class="site-main">
+    <router-outlet />
+  </main>
+
+  <footer class="site-footer">
+    Aplicación de prueba de gestión de productos
+  </footer>
+</div>

@@ -6,7 +6,9 @@
 /out-tsc
 
 # dependencies
-/node_modules
+node_modules/
+/frontend/.angular/
+/frontend/dist/
 
 # IDEs and editors
 /.idea
@@ -32,6 +34,12 @@
 npm-debug.log
 testem.log
 /typings
+
+# Local API uploads and secrets
+/backend/.env
+/backend/uploads/*
+!/backend/uploads/.gitkeep
+!/backend/uploads/product-placeholder.svg
 
 # e2e
 /e2e/*.js

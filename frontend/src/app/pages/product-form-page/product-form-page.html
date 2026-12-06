@@ -1,0 +1,62 @@
+<div class="page-heading">
+  <h2>{{ title }}</h2>
+  <p class="text-body-secondary">Completa los datos del producto.</p>
+</div>
+
+@if (errorMessage()) {
+  <div class="alert alert-danger" role="alert">{{ errorMessage() }}</div>
+}
+
+@if (isLoading()) {
+  <p role="status">Cargando producto...</p>
+} @else {
+  <form [formGroup]="form" (ngSubmit)="save()" class="row g-3">
+    <div class="col-12 col-lg-7">
+      <label for="nombre" class="form-label">Nombre</label>
+      <input id="nombre" type="text" class="form-control" formControlName="nombre" maxlength="120">
+      @if (form.controls.nombre.touched && form.controls.nombre.invalid) {
+        <div class="form-text text-danger">El nombre es obligatorio (máximo 120 caracteres).</div>
+      }
+    </div>
+
+    <div class="col-12 col-lg-7">
+      <label for="descripcion" class="form-label">Descripción</label>
+      <textarea id="descripcion" class="form-control" rows="4" formControlName="descripcion" maxlength="2000"></textarea>
+      @if (form.controls.descripcion.touched && form.controls.descripcion.invalid) {
+        <div class="form-text text-danger">La descripción es obligatoria (máximo 2000 caracteres).</div>
+      }
+    </div>
+
+    <div class="col-12 col-md-4 col-lg-3">
+      <label for="precio" class="form-label">Precio (€)</label>
+      <input id="precio" type="number" min="0" step="0.01" class="form-control" formControlName="precio">
+      @if (form.controls.precio.touched && form.controls.precio.invalid) {
+        <div class="form-text text-danger">Indica un precio válido, igual o mayor que cero.</div>
+      }
+    </div>
+
+    <div class="col-12 col-lg-7">
+      <label for="imagen" class="form-label">Imagen del producto</label>
+      <input
+        id="imagen"
+        type="file"
+        class="form-control"
+        accept="image/jpeg,image/png,image/webp,image/gif"
+        (change)="onFileChange($event)">
+      <div class="form-text">JPEG, PNG, WebP o GIF; máximo 5 MB.</div>
+    </div>
+
+    @if (previewImage) {
+      <div class="col-12 col-lg-7">
+        <img [src]="previewImage" [alt]="'Vista previa de ' + (form.controls.nombre.value || 'producto')" class="detail-image rounded">
+      </div>
+    }
+
+    <div class="col-12 form-actions">
+      <button type="submit" class="btn btn-success" [disabled]="form.invalid || isSaving()">
+        {{ isSaving() ? 'Guardando...' : title }}
+      </button>
+      <a routerLink="/productos" class="btn btn-outline-secondary">Cancelar</a>
+    </div>
+  </form>
+}
